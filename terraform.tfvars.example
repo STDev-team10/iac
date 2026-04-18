@@ -1,0 +1,3 @@
+aws_region    = "ap-northeast-2"
+name          = "low-cost-ec2"
+instance_type = "t4g.nano"
